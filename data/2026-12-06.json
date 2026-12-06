@@ -1,15 +1,28 @@
 {
- "generado_en": "2026-12-06T13:07:37.443075+00:00",
- "modo": "normal",
+ "generado_en": "2026-12-06T18:58:42.258856+00:00",
+ "modo": "degradado",
  "fuentes_fallidas": [
   "Search Engine Land: HTTPError",
-  "Jon Loomer (Meta Ads): XML invalido",
   "Optmyzr Blog: HTTPError",
   "r/PPC: HTTPError"
  ],
- "candidatos": 75,
- "destacados": 2,
+ "candidatos": 76,
+ "destacados": 3,
  "items": [
+  {
+   "id": "d5d32be3452fb5b0",
+   "url": "https://www.seroundtable.com/google-search-interview-2027-42695.html",
+   "titulo": "Google Search Interview On 2027, Search Console Releases, AI Agents & More",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-06T15:55:00+00:00",
+   "resumen": "Aleyda Solis sat down with John Mueller, Martin Splitt, and Daniel Waisberg of the Google Search team for an hour-long interview. Aleyda summed up the interview on her blog if you don't want to watch the whole interview, but the key points that I liked were how Google decides what Search Console features to release and also what SEOs should prioritize for 2027.",
+   "categoria": "mercado",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://images.seroundtable.com/google-crystal-ball-Jx89k6HQ.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
   {
    "id": "026a115e7b2fa1ee",
    "url": "https://ppc.land/viant-cuts-8-of-staff-and-most-of-the-7-3m-cost-comes-in-shares/",
@@ -1061,7 +1074,7 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-06T13:07:37.443075+00:00",
+ "comprobado_en": "2026-12-06T18:58:42.258856+00:00",
  "pasadas": [
   {
    "hora": "2026-12-06T13:07:37.443075+00:00",
@@ -1069,6 +1082,15 @@
    "fuentes_fallidas": [
     "Search Engine Land: HTTPError",
     "Jon Loomer (Meta Ads): XML invalido",
+    "Optmyzr Blog: HTTPError",
+    "r/PPC: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-06T18:58:42.258856+00:00",
+   "modo": "degradado",
+   "fuentes_fallidas": [
+    "Search Engine Land: HTTPError",
     "Optmyzr Blog: HTTPError",
     "r/PPC: HTTPError"
    ]
