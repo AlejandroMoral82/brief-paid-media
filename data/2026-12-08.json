@@ -1,14 +1,140 @@
 {
- "generado_en": "2026-12-08T00:14:13.994949+00:00",
+ "generado_en": "2026-12-08T15:20:22.970775+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Search Engine Land: HTTPError",
   "Optmyzr Blog: HTTPError",
   "r/PPC: HTTPError"
  ],
- "candidatos": 75,
- "destacados": 10,
+ "candidatos": 84,
+ "destacados": 14,
  "items": [
+  {
+   "id": "01d54ee08208907e",
+   "url": "https://www.adexchanger.com/daily-news-roundup/tuesday-08122026/",
+   "titulo": "Don’t Get Used To An Ad-Free Gemini; Only The Nobody Survive",
+   "fuente": "AdExchanger",
+   "publicado": "2026-12-08T05:03:46+00:00",
+   "resumen": "Google's plans to bring ads to Gemini; search engine Brave sues Google for damages; and Nielsen has a new, AI-focused structure. The post Don’t Get Used To An Ad-Free Gemini; Only The Nobody Survive appeared first on AdExchanger .",
+   "categoria": "mercado",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.adexchanger.com/wp-content/uploads/2025/06/Alphabet-soup-Google-ad-products-comic-detail.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "79f53c02cae441c9",
+   "url": "https://www.jonloomer.com/meta-ai-generated-text-turned-off/",
+   "titulo": "Check Your Breakdowns: Meta May Be Using AI Text You Turned Off",
+   "fuente": "Jon Loomer (Meta Ads)",
+   "publicado": "2026-12-08T12:30:18+00:00",
+   "resumen": "Meta may be using AI-generated text in your ads even after you turned it off. Here's how to check your breakdowns and what fixed it for me. The post Check Your Breakdowns: Meta May Be Using AI Text You Turned Off appeared first on Jon Loomer Digital .",
+   "categoria": "plataformas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://www.jonloomer.com/wp-content/uploads/2026/12/Check-Your-Meta-Text-Breakdowns-300x157.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "f8774124bb0da3c6",
+   "url": "https://www.seroundtable.com/google-ads-dismiss-recommendations-time-period-42708.html",
+   "titulo": "Google Ads Lets You Dismiss All Recommendations For Time Period",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-08T12:41:00+00:00",
+   "resumen": "Google Ads updated the feature to dismiss recommendations in the advertiser console to let you specify (a) if you want to dismiss this recommendation or all current and future recommendations and (b) for how long you want to dismiss those recommendations.",
+   "categoria": "plataformas",
+   "posicion": 2,
+   "destacado": true,
+   "imagen": "https://images.seroundtable.com/google-ads-dismiss-recommendations-time-period-cjBsogg9.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "75b43e119d6a528e",
+   "url": "https://www.seroundtable.com/google-ads-suggested-columns-42693.html",
+   "titulo": "Google Ads Suggested Reporting Columns",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-08T12:11:00+00:00",
+   "resumen": "Google Ads is now testing showing \"suggested\" columns within reporting on the Account, Campaign, Ad Group or Ad reporting levels.",
+   "categoria": "plataformas",
+   "posicion": 3,
+   "destacado": true,
+   "imagen": "https://images.seroundtable.com/google-ads-siuggested-columns-rFsBQJDj.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "f82709eabd2b34bf",
+   "url": "https://ppc.land/nielsen-splits-in-four-as-google-hires-to-bring-ads-into-the-gemini-app/",
+   "titulo": "Nielsen splits in four as Google hires to bring ads into the Gemini app",
+   "fuente": "PPC Land",
+   "publicado": "2026-12-08T06:20:29+00:00",
+   "resumen": "Nielsen split into four units, Google posted a job to put ads in Gemini, DoorDash's breach hit 273.9m emails and The New York Times agreed to buy Letterboxd.",
+   "categoria": "mercado",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "https://ppc.land/content/images/2026/12/nielsen-split-four-units-google-gemini-app-ads-sawn-ratings-meter-speech-bubble-price-tag.jpg",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "cda2273696225437",
+   "url": "https://www.seroundtable.com/google-news-gai-features-42691.html",
+   "titulo": "Google News GAI Features: Story Previews, Audio Briefings & Multimedia",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-08T12:21:00+00:00",
+   "resumen": "Google posted a new help document in the Google Publisher Center named About Google News GAI features and publisher partnerships. This document talks about how Google News licenses content that \"powers Google News GAI features.\" These features include story previews, audio briefings and multimedia article cards - some features we've covered here before.",
+   "categoria": "mercado",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "b552fcf68a074158",
+   "url": "https://www.seroundtable.com/openai-chatgpt-ads-enable-agent-chats-42703.html",
+   "titulo": "OpenAI ChatGPT Ads Enable Agent Chats Adds Chat Button To Ads",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-08T12:51:00+00:00",
+   "resumen": "A few months ago, OpenAI announced the ability to add sponsored agent chats to ads, and now advertisers can \"enable agent chats\" on their ads. This will add to the ChatGPT ad the ability to click a chat button, the chat button can say \"Chat with us,\" \"Start chat,\" \"Chat with us\" and various flavors of that.",
+   "categoria": "plataformas",
+   "posicion": 4,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "7850ae67fcd1d051",
+   "url": "https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html",
+   "titulo": "Google AI Mode Gets Recipe Carousels For Unbranded Queries",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-08T12:31:00+00:00",
+   "resumen": "Google is now showing the recipe carousel cards in the AI Mode results for unbranded queries. Supposedly, Google would only show recipe carousels for branded queries, but not for generic queries like [butter sandwich recipe].",
+   "categoria": "plataformas",
+   "posicion": 5,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "af90567a5d837593",
+   "url": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html",
+   "titulo": "Google Unleashed The December 2026 Spam Update",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-08T10:50:00+00:00",
+   "resumen": "Google announced the December 2026 spam update and said it could take up to a week to roll out (though Google posted two weeks on LinkedIn). This is a global update and impacts all languages. This only impacts sites that spam, but any update may cause collateral damage.",
+   "categoria": "plataformas",
+   "posicion": 6,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "ac0d433f16225c3f",
    "url": "https://ppc.land/google-tag-manager-starts-counting-back-button-visits-it-used-to-miss/",
@@ -1060,10 +1186,19 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-08T00:14:13.994949+00:00",
+ "comprobado_en": "2026-12-08T15:20:22.970775+00:00",
  "pasadas": [
   {
    "hora": "2026-12-08T00:14:13.994949+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Search Engine Land: HTTPError",
+    "Optmyzr Blog: HTTPError",
+    "r/PPC: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-08T15:20:22.970775+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Search Engine Land: HTTPError",
