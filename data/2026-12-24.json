@@ -1,14 +1,112 @@
 {
- "generado_en": "2026-12-24T11:17:38.592385+00:00",
+ "generado_en": "2026-12-24T17:29:52.492421+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Search Engine Land: HTTPError",
   "Optmyzr Blog: HTTPError",
   "r/PPC: HTTPError"
  ],
- "candidatos": 38,
- "destacados": 6,
+ "candidatos": 45,
+ "destacados": 8,
  "items": [
+  {
+   "id": "39f01811cc15d728",
+   "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
+   "titulo": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-24T12:51:00+00:00",
+   "resumen": "OpenAI published a new document explaining how ChatGPT search ranks web results, how memory can affect search, and how to personalize your experience. The document, titled ChatGPT search recommendation, ranking, and personalization, was posted last night.",
+   "categoria": "mercado",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://images.seroundtable.com/floating-ai-chat-cards-IrU353bK.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "0217eaa9f9d112ff",
+   "url": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
+   "titulo": "Google Ads In AI Overviews With More Detailed Ad Descriptions",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-24T12:31:00+00:00",
+   "resumen": "Google Ads is testing adding more detailed ad descriptions and summaries above the ads within the AI Overviews. Google is writing an introductory line and then listing bullet-point summaries for the ads it shows directly below'\"it seems redundant, but maybe this is part of the test for the \"Intentional Discovery\" ads we covered earlier this week?",
+   "categoria": "plataformas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://images.seroundtable.com/google-ad-summary-descriptions-top-of-ads-zXUk5Z7H.png",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "41e23ab1deda8f01",
+   "url": "https://www.seroundtable.com/recap-12-24-2026-42846.html",
+   "titulo": "Daily Search Forum Recap: December 24, 2026",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-24T15:00:00+00:00",
+   "resumen": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. OpenAI documents how ChatGPT Search ranks web results...",
+   "categoria": "mercado",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "dc4fd81c4a38b5a0",
+   "url": "https://www.seroundtable.com/bing-christmas-snow-globe-42848.html",
+   "titulo": "Bing Christmas Snow Globe On Home Page & Search Results",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-24T12:36:00+00:00",
+   "resumen": "Microsoft has added more holiday spirit to Bing Search, including a snow globe on the home page and interactive features. It also adds a snow globe feature in Bing search results that you can shake and light up.",
+   "categoria": "mercado",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "40cb327c5e6a8988",
+   "url": "https://www.seroundtable.com/google-merchant-center-image-update-faq-42838.html",
+   "titulo": "Google Merchant Center Image Size Update & Automatic Image Update Guide",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-24T12:11:00+00:00",
+   "resumen": "Google's Victoria Kroll posted more details and a much larger FAQ on the Google Merchant Center automatic image improvements for low-resolution product images. She posted this in the Google Merchant Center help forums and wrote:",
+   "categoria": "plataformas",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "8d6ee1e49f57dfdd",
+   "url": "https://www.seroundtable.com/google-ads-dark-mode-42845.html",
+   "titulo": "Google Ads Web Advertiser Console Now Supports Dark Mode",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-24T12:41:00+00:00",
+   "resumen": "Google Ads has rolled out dark mode support within the Google Ads web interface. It has supported dark mode in the Google Ads mobile app since 2020. But now the Google Ads web advertiser console supports it as well; it only took 6 years.",
+   "categoria": "plataformas",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "077493f742f072a2",
+   "url": "https://www.seroundtable.com/google-business-profile-faster-phone-email-verification-42839.html",
+   "titulo": "Google Business Profile Adds Faster Phone & Email Verification",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-24T12:21:00+00:00",
+   "resumen": "Google added new \"Faster\" options to verify your phone number and email address within Google Business Profiles. If you see a \"Faster\" label on a specific phone number or email address when verifying your business and you select it, the verification process should be expedited.",
+   "categoria": "plataformas",
+   "posicion": 4,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "5fade9303e80773a",
    "url": "https://ppc.land/blurred-pack-clear-flavour-uk-watchdog-bans-two-arnotts-shapes-ads/",
@@ -542,10 +640,19 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-24T11:17:38.592385+00:00",
+ "comprobado_en": "2026-12-24T17:29:52.492421+00:00",
  "pasadas": [
   {
    "hora": "2026-12-24T11:17:38.592385+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Search Engine Land: HTTPError",
+    "Optmyzr Blog: HTTPError",
+    "r/PPC: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-24T17:29:52.492421+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Search Engine Land: HTTPError",
