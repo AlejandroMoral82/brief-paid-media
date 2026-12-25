@@ -1,14 +1,112 @@
 {
- "generado_en": "2026-12-25T11:25:29.677928+00:00",
+ "generado_en": "2026-12-25T17:27:23.654579+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Search Engine Land: HTTPError",
   "Optmyzr Blog: HTTPError",
   "r/PPC: HTTPError"
  ],
- "candidatos": 44,
- "destacados": 3,
+ "candidatos": 51,
+ "destacados": 5,
  "items": [
+  {
+   "id": "4101d368c59bdda1",
+   "url": "https://www.seroundtable.com/google-john-mueller-working-on-christmas-42855.html",
+   "titulo": "Google's John Mueller Working On Christmas (2026 Edition)",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-25T12:51:00+00:00",
+   "resumen": "For the past 19 or so years, Google's John Mueller has worked on Christmas to support those who need help with their Google Search ranking and SEO concerns.",
+   "categoria": "mercado",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://images.seroundtable.com/john-mueller-christmas-2026-Oq3hiYFP.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "214038d5b51ac17d",
+   "url": "https://www.seroundtable.com/video-12-25-2026-42849.html",
+   "titulo": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-25T13:01:00+00:00",
+   "resumen": "Merry Christmas and Happy Holidays - this week we covered that blog post Google deleted that admitted fewer people click through from AI search and that it broke its contract with the web. Google also had confusing markdown",
+   "categoria": "plataformas",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://img.youtube.com/vi/xj4wnTq_Lhw/maxresdefault.jpg",
+   "texto_disponible": true,
+   "sin_fecha": false
+  },
+  {
+   "id": "34ce74b9f155998a",
+   "url": "https://www.seroundtable.com/google-discover-feed-selling-survery-41387.html",
+   "titulo": "Google Asking If The Discover Feed Is Too Salesy",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-25T12:41:00+00:00",
+   "resumen": "Sometimes the Google Discover feed might show you products or stories about products or services. And Google wants to know, if by doing that, the Discover feed is too salesy and pushing products and services on you too much.",
+   "categoria": "plataformas",
+   "posicion": 2,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "f518adfc0bdb2577",
+   "url": "https://www.seroundtable.com/bing-dotted-underlines-search-snippets-41635.html",
+   "titulo": "Bing Tests Dotted Underlines In Search Snippets",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-25T12:31:00+00:00",
+   "resumen": "Microsoft Bing is testing dotted underlined words in the search results snippet. I believe you can click on the dotted underlined word and be taken to a new set of search results.",
+   "categoria": "plataformas",
+   "posicion": 3,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "e46024ac3714e770",
+   "url": "https://www.seroundtable.com/bing-continue-exploring-42212.html",
+   "titulo": "Bing Home Page Continue Exploring Box With Previous Queries",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-25T12:21:00+00:00",
+   "resumen": "Microsoft is testing a new box on the Bing Search home page that says \"Continue exploring.\" The box appears to show previous searches and queries the searcher has entered, prompting them to return to those searches to continue exploring those topics.",
+   "categoria": "plataformas",
+   "posicion": 4,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "1a77c7f64894fa71",
+   "url": "https://www.seroundtable.com/bing-testing-underlined-search-descriptions-41579.html",
+   "titulo": "Bing Tests Underlined Search Descriptions",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-25T12:11:00+00:00",
+   "resumen": "Microsoft Bing is testing underlining the search descriptions when you hover your mouse cursor over the Bing Search result snippets. I don't think we've seen Bing test this with the description, we have with the title in the snippet but not the description.",
+   "categoria": "plataformas",
+   "posicion": 5,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
+  {
+   "id": "e60fac8ea7071a63",
+   "url": "https://www.seroundtable.com/recap-12-25-2026-42858.html",
+   "titulo": "Daily Search Forum Recap: December 25, 2026",
+   "fuente": "Search Engine Roundtable",
+   "publicado": "2026-12-25T15:00:00+00:00",
+   "resumen": "Here is a recap of what happened in the search forums today, through the eyes of the Search Engine Roundtable and other search forums on the web. Google said the Search Console MCP will be taken down. John Mueller, 19 years in a row...",
+   "categoria": "plataformas",
+   "posicion": 6,
+   "destacado": false,
+   "imagen": "",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "e9d6924da565fd01",
    "url": "https://ppc.land/vendors-that-reuse-client-data-lose-their-cover-dutch-watchdog-says/",
@@ -626,10 +724,19 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-25T11:25:29.677928+00:00",
+ "comprobado_en": "2026-12-25T17:27:23.654579+00:00",
  "pasadas": [
   {
    "hora": "2026-12-25T11:25:29.677928+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Search Engine Land: HTTPError",
+    "Optmyzr Blog: HTTPError",
+    "r/PPC: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-25T17:27:23.654579+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Search Engine Land: HTTPError",
