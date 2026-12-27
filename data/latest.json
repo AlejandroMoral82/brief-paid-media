@@ -1,14 +1,28 @@
 {
- "generado_en": "2026-12-27T11:01:27.670551+00:00",
+ "generado_en": "2026-12-27T17:13:38.358184+00:00",
  "modo": "normal",
  "fuentes_fallidas": [
   "Search Engine Land: HTTPError",
   "Optmyzr Blog: HTTPError",
   "r/PPC: HTTPError"
  ],
- "candidatos": 45,
- "destacados": 2,
+ "candidatos": 46,
+ "destacados": 3,
  "items": [
+  {
+   "id": "ade4ae9aefc5bf74",
+   "url": "https://ppc.land/5-second-views/",
+   "titulo": "5-second views",
+   "fuente": "PPC Land",
+   "publicado": "2026-12-27T16:51:19+00:00",
+   "resumen": "5-second views count video ads watched for five seconds or to the end if shorter. How Amazon uses the threshold, and how the 5-second view rate is worked out.",
+   "categoria": "retail",
+   "posicion": 1,
+   "destacado": true,
+   "imagen": "https://ppc.land/content/images/2026/12/amazon-5-second-views-one-of-four-panels-past-fifth-measuring-rod.jpeg",
+   "texto_disponible": false,
+   "sin_fecha": false
+  },
   {
    "id": "4e6eaa687974d099",
    "url": "https://ppc.land/attentive-reach/",
@@ -640,10 +654,19 @@
    "sin_fecha": false
   }
  ],
- "comprobado_en": "2026-12-27T11:01:27.670551+00:00",
+ "comprobado_en": "2026-12-27T17:13:38.358184+00:00",
  "pasadas": [
   {
    "hora": "2026-12-27T11:01:27.670551+00:00",
+   "modo": "normal",
+   "fuentes_fallidas": [
+    "Search Engine Land: HTTPError",
+    "Optmyzr Blog: HTTPError",
+    "r/PPC: HTTPError"
+   ]
+  },
+  {
+   "hora": "2026-12-27T17:13:38.358184+00:00",
    "modo": "normal",
    "fuentes_fallidas": [
     "Search Engine Land: HTTPError",
